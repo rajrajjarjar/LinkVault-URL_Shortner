@@ -1,0 +1,20 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "description": "link shortner project",
+  "homepage": "https://github.com/rajrajjarjar/LinkVault-URL_Shortner#readme",
+  "bugs": {
+    "url": "https://github.com/rajrajjarjar/LinkVault-URL_Shortner/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rajrajjarjar/LinkVault-URL_Shortner.git"
+  },
+  "license": "ISC",
+  "author": "Rajvardhan Chauhan",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "npm run dev"
+  }
+}
