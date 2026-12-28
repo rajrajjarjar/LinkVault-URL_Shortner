@@ -1,0 +1,18 @@
+{
+  "Express req, res": {
+    "scope": "javascript",
+    "prefix": "req",
+    "body": ["req, res"],
+    "description": "Insert req, res"
+  },
+  "Express route handler": {
+    "scope": "javascript",
+    "prefix": "rhandler",
+    "body": [
+      "(req, res) => {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Express (req, res) => {} handler"
+  }
+}
