@@ -1,21 +1,21 @@
 require('dotenv').config();
-const jwt = require('jsonwebtoken');
-const { unauthenticated } = require('../errors/index');
+
+const { Unauthenticated } = require('../errors/index');
 const jwt = require('jsonwebtoken')
-const authIt = async (req, res) => {
+const authIt = async (req, res, next) => {
     const authHeader = req.headers.authorization;
-    if (!authHeader || !authHeader.startsWith('Bearere ')) {
-        throw new unauthenticated('no token provided')
+    if (!authHeader || !authHeader.startsWith('Bearer ')) {
+        throw new Unauthenticated('no token provided')
     }
     const token = authHeader.split(' ')[1];
     try {
-        const decoded = jwt.verify(token, proccess.env.JWT_SECRET)
-        const { name, email } = decoded;
-        req.user = { name, email };
+        const decoded = jwt.verify(token, process.env.JWT_SECRET)
+        const { id, email } = decoded;
+        req.user = { id, email };
         next()
     }
     catch (error) {
-        throw new unathenticated("user is not allowed to access");
+        throw new Unauthenticated("user is not allowed to access");
 
     }
 
