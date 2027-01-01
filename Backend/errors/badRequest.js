@@ -1,5 +1,5 @@
-const CustomApiError = require('./customApiError')
-const { StatusCodes } = require('http-status-codes')
+import CustomApiError from './customApiError.js';
+import { StatusCodes } from 'http-status-codes';
 
 class badRequest extends CustomApiError {
     constructor(message) {
@@ -7,4 +7,4 @@ class badRequest extends CustomApiError {
         this.statusCode = StatusCodes.BAD_REQUEST
     }
 }
-module.exports = badRequest
+export default badRequest;

@@ -1,5 +1,5 @@
-const CustomApiError = require('./customApiError')
-const { StatusCodes } = require('http-status-codes')
+import CustomApiError from './customApiError.js';
+import { StatusCodes } from 'http-status-codes';
 
 class Unauthenticated extends CustomApiError {
     constructor(message) {
@@ -7,4 +7,4 @@ class Unauthenticated extends CustomApiError {
         this.statusCode = StatusCodes.UNAUTHORIZED
     }
 }
-module.exports = Unauthenticated
+export default Unauthenticated;

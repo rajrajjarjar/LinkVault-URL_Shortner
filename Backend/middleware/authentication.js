@@ -1,7 +1,7 @@
-require('dotenv').config();
+import 'dotenv/config';
 
-const { Unauthenticated } = require('../errors/index');
-const jwt = require('jsonwebtoken')
+import { Unauthenticated } from '../errors/index.js';
+import jwt from 'jsonwebtoken';
 const authIt = async (req, res, next) => {
     const authHeader = req.headers.authorization;
     if (!authHeader || !authHeader.startsWith('Bearer ')) {
@@ -20,4 +20,4 @@ const authIt = async (req, res, next) => {
     }
 
 }
-module.exports = authIt;
+export default authIt;

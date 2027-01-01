@@ -1,12 +1,9 @@
-const
-    badRequest
-        = require('./badRequest')
-const CustomApiError = require('./customApiError');
-const Unauthenticated = require('./Unauthenticated')
+import badRequest from './badRequest.js';
+import CustomApiError from './customApiError.js';
+import Unauthenticated from './Unauthenticated.js';
 
-module.exports = {
+export {
     CustomApiError,
     Unauthenticated,
-
     badRequest
-}
+};

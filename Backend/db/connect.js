@@ -1,4 +1,4 @@
-const mongoose = require('mongoose');
+import mongoose from 'mongoose';
 
 
 
@@ -8,4 +8,4 @@ const connectDb = async (url) => {
 
 
 }
-module.exports = connectDb;
+export default connectDb;

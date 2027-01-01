@@ -1,24 +1,24 @@
-const express = require('express');
-const router = express();
-const {
+import express from 'express';
+const router = express.Router();
+import {
     getAllUrls,
 
     addAnUrl,
     patchUrl,
     deleteUrl
-} = require('../controllers/method')
-const authIt = require('../middleware/authentication')
+} from '../controllers/method.js';
+import authIt from '../middleware/authentication.js';
 
-const {
+import {
     register,
     login
-} = require('../controllers/login');
-router.route('/').get(getAllUrls);
-router.route('/addUrl').post(addAnUrl);
+} from '../controllers/login.js';
+router.route('/').get(authIt, getAllUrls);
+router.route('/addUrl').post(authIt, addAnUrl);
 router.route('/patch').patch(patchUrl);
 router.route('/register').post(register);
 router.route('/login').post(login)
 
-module.exports = router;
+export default router;
 
 

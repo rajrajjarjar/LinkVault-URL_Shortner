@@ -1,4 +1,4 @@
-const mongoose = require('mongoose');
+import mongoose from 'mongoose';
 
 
 const User = new mongoose.Schema({
@@ -28,4 +28,4 @@ const User = new mongoose.Schema({
 })
 
 const user = mongoose.model('user', User);
-module.exports = user;
+export default user;

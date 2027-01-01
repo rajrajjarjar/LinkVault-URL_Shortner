@@ -3,4 +3,4 @@ class CustomApiError extends Error {
         super(message)
     }
 }
-module.exports = CustomApiError;
+export default CustomApiError;

@@ -4,4 +4,4 @@ const errorHandler = (err, req, res, next) => {
         msg: err.message || "something went wrong"
     })
 }
-module.exports = errorHandler;
+export default errorHandler;

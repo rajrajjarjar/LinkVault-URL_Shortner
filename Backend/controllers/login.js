@@ -1,8 +1,8 @@
-const user = require('../models/User');
-const { badRequest, Unauthenticated } = require('../errors/index');
-const bcrypt = require('bcrypt')
-const jwt = require('jsonwebtoken')
-require('dotenv').config();
+import user from '../models/User.js';
+import { badRequest, Unauthenticated } from '../errors/index.js';
+import bcrypt from 'bcrypt';
+import jwt from 'jsonwebtoken';
+import 'dotenv/config';
 const register = async (req, res) => {
     const { name, email, password } = req.body;
     if (!name) {
@@ -64,6 +64,6 @@ const login = async (req, res) => {
 
 }
 
-module.exports = {
+export {
     register, login
-}
+};

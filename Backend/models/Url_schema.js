@@ -1,11 +1,11 @@
-const mongoose = require('mongoose')
+import mongoose from 'mongoose';
 
 
 const UrlSchema = mongoose.Schema({
     userId: {
         type: String,
         required: true,
-        unique: true,
+
         immutable: true
     },
     originalUrl: {
@@ -29,11 +29,11 @@ const UrlSchema = mongoose.Schema({
     },
     isActive: {
         type: Boolean,
-        deault: true,
+        default: true,
     },
     expiredAt: {
         type: Date,
-        default: 30,
+        default: date.now() + 30 * 24 * 60 * 60 * 1000,
     },
     totalClicks: {
         type: Number,
@@ -45,4 +45,4 @@ const UrlSchema = mongoose.Schema({
 })
 
 const urlModel = mongoose.model('url', UrlSchema);
-module.exports = urlModel;
+export default urlModel;
